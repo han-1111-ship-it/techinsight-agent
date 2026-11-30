@@ -1,0 +1,7 @@
+endpoint,latency_ms,status_code
+/orders,100,200
+/orders,200,200
+/orders,300,500
+/users,20,200
+/users,40,200
+/users,60,200

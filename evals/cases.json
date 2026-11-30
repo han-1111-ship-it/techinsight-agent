@@ -1,0 +1,5 @@
+[
+  {"id":"rag", "question":"根据知识库说明接口延迟可能的排查方向，并引用来源。", "required_tools":["search_knowledge_base"], "expected_document":"troubleshooting.md"},
+  {"id":"data", "question":"按 endpoint 计算 latency_ms 的平均值和 P95。", "required_tools":["describe_dataset","analyze_metrics"], "expected_mean":200.0},
+  {"id":"combined", "question":"按 endpoint 分析 latency_ms 的均值和 P95，并结合知识库解释可能原因，区分假设和事实。", "required_tools":["analyze_metrics","search_knowledge_base"], "expected_document":"troubleshooting.md", "expected_mean":200.0}
+]
